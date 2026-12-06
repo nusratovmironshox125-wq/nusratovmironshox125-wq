@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" role="img" aria-label="Mironshoh Nusratov, Java Backend Developer">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#10283D"/><stop offset="1" stop-color="#087B7D"/>
+  </linearGradient>
+  <pattern id="p" width="48" height="48" patternUnits="userSpaceOnUse">
+    <path d="M0 47.5H48M47.5 0V48" stroke="#FFFFFF" stroke-opacity=".045"/>
+    <circle cx="2" cy="2" r="1" fill="#A9F0E8" fill-opacity=".22"/>
+  </pattern>
+</defs>
+<rect width="1200" height="270" rx="22" fill="url(#g)"/>
+<rect width="1200" height="270" rx="22" fill="url(#p)"/>
+<path d="M0 205 C190 155 280 250 460 204 S755 153 930 202 1080 233 1200 176 V270 H0Z" fill="#0A5263" fill-opacity=".55"/>
+<path d="M0 225 C198 185 292 259 480 220 S800 179 970 221 1108 238 1200 204" fill="none" stroke="#73DDD1" stroke-opacity=".55" stroke-width="2"/>
+<text x="600" y="111" text-anchor="middle" fill="#F5FAFC" font-family="Arial, sans-serif" font-size="54" font-weight="700">Mironshoh Nusratov</text>
+<text x="600" y="157" text-anchor="middle" fill="#9CF0E3" font-family="Arial, sans-serif" font-size="23">Java Backend Developer</text>
+</svg>
