@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" alt="Mironshoh Nusratov, Middle Java Backend Developer" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Mironshoh Nusratov, Middle Java Backend Developer" width="100%"></p>
 
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <b>Русский</b></p>
 
