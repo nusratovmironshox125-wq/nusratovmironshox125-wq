@@ -19,12 +19,12 @@
   <text x="64" y="228" fill="#CBD5E1" font-size="22">Microservices, REST APIs and SQL databases</text>
   <g font-size="19" font-weight="600" fill="#E2E8F0" text-anchor="middle">
     <g fill="#FFFFFF" fill-opacity=".08" stroke="#5EEAD4" stroke-opacity=".45">
-      <rect x="64" y="262" width="98" height="40" rx="20"/><rect x="174" y="262" width="138" height="40" rx="20"/>
-      <rect x="324" y="262" width="138" height="40" rx="20"/><rect x="474" y="262" width="98" height="40" rx="20"/>
-      <rect x="584" y="262" width="98" height="40" rx="20"/>
+      <rect x="64" y="262" width="122" height="40" rx="20"/><rect x="198" y="262" width="138" height="40" rx="20"/>
+      <rect x="348" y="262" width="138" height="40" rx="20"/><rect x="498" y="262" width="98" height="40" rx="20"/>
+      <rect x="608" y="262" width="98" height="40" rx="20"/>
     </g>
-    <text x="113" y="289">Java 21</text><text x="243" y="289">Spring Boot</text><text x="393" y="289">PostgreSQL</text>
-    <text x="523" y="289">Docker</text><text x="633" y="289">CI/CD</text>
+    <text x="125" y="289">Java 17/21</text><text x="267" y="289">Spring Boot</text><text x="417" y="289">PostgreSQL</text>
+    <text x="547" y="289">Docker</text><text x="657" y="289">CI/CD</text>
   </g>
 </g>
 <g transform="translate(760 56)">
