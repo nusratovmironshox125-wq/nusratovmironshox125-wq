@@ -1,42 +1,77 @@
-<p align="center"><a href="README.md">English</a> | <a href="README.ru.md">Русский</a></p>
+<p align="center"><img src="assets/header.svg" alt="Mironshoh Nusratov, Middle Java Backend Developer" width="100%"></p>
 
-<p align="center"><img src="assets/header.svg" alt="Mironshoh Nusratov — Java Backend Developer" width="100%"></p>
+<p align="center"><b>English</b> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a></p>
 
-<p align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2800&pause=900&color=66D9D0&center=true&vCenter=true&width=850&lines=Java+Backend+Developer+%7C+Spring+Boot+%7C+PostgreSQL+%7C+REST+API" alt="Java Backend Developer | Spring Boot | PostgreSQL | REST API"></p>
+## About
 
-<p align="center"><a href="https://www.linkedin.com/in/mironshoh-nusratov/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a></p>
+I build backend systems in Java and Spring Boot: REST APIs, role-based security, relational data models and services that talk to each other through events. I like code that is covered by tests, documented and starts with one command.
 
-### 👋 About Me
+- **Focus:** Spring Boot microservices, PostgreSQL, clean modular architecture
+- **Education:** Java backend course, PDP Academy
+- **Languages:** Uzbek, Russian
+- **Location:** Tashkent, Uzbekistan. Open to Middle Java Backend Developer positions
 
-- ☕ I am building Java backend skills through self-study and the Java course at PDP Academy.
-- 🧩 I practice Java, Spring Boot, REST APIs, databases, and tests.
-- 🎯 I am looking for a Junior Java Backend Developer position in Tashkent, Uzbekistan.
+## Tech stack
 
-### 🛠 Tech Stack
+<table>
+<tr><td><b>Java core</b></td><td><img src="https://img.shields.io/badge/Java%2021-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21"> <img src="https://img.shields.io/badge/Collections-334155?style=flat-square" alt="Collections"> <img src="https://img.shields.io/badge/Stream%20API-334155?style=flat-square" alt="Stream API"> <img src="https://img.shields.io/badge/Generics-334155?style=flat-square" alt="Generics"> <img src="https://img.shields.io/badge/Multithreading-334155?style=flat-square" alt="Multithreading"> <img src="https://img.shields.io/badge/SOLID-334155?style=flat-square" alt="SOLID"> <img src="https://img.shields.io/badge/Design%20Patterns-334155?style=flat-square" alt="Design Patterns"></td></tr>
+<tr><td><b>Spring</b></td><td><img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring MVC"> <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"> <img src="https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA"> <img src="https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud"> <img src="https://img.shields.io/badge/AOP-334155?style=flat-square" alt="AOP"> <img src="https://img.shields.io/badge/JWT-334155?style=flat-square" alt="JWT"> <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate"></td></tr>
+<tr><td><b>API</b></td><td><img src="https://img.shields.io/badge/REST-0F766E?style=flat-square" alt="REST"> <img src="https://img.shields.io/badge/OpenAPI%20%2F%20Swagger-5B8C1A?style=flat-square&logo=swagger&logoColor=white" alt="OpenAPI / Swagger"> <img src="https://img.shields.io/badge/OpenFeign-0F766E?style=flat-square" alt="OpenFeign"> <img src="https://img.shields.io/badge/WebSocket-0F766E?style=flat-square" alt="WebSocket"> <img src="https://img.shields.io/badge/GraphQL-C2187A?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL"></td></tr>
+<tr><td><b>Databases</b></td><td><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/PL%2FpgSQL-334155?style=flat-square" alt="PL/pgSQL"> <img src="https://img.shields.io/badge/MongoDB-3F8F3B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" alt="Flyway"> <img src="https://img.shields.io/badge/Liquibase-2962FF?style=flat-square&logo=liquibase&logoColor=white" alt="Liquibase"></td></tr>
+<tr><td><b>Microservices</b></td><td><img src="https://img.shields.io/badge/API%20Gateway-0F766E?style=flat-square" alt="API Gateway"> <img src="https://img.shields.io/badge/Outbox-0F766E?style=flat-square" alt="Outbox"> <img src="https://img.shields.io/badge/Resilience4j-0F766E?style=flat-square" alt="Resilience4j"> <img src="https://img.shields.io/badge/Zipkin-0F766E?style=flat-square" alt="Zipkin"> <img src="https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white" alt="MinIO"></td></tr>
+<tr><td><b>Testing</b></td><td><img src="https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5"> <img src="https://img.shields.io/badge/Mockito-334155?style=flat-square" alt="Mockito"> <img src="https://img.shields.io/badge/Testcontainers-16A0B0?style=flat-square" alt="Testcontainers"> <img src="https://img.shields.io/badge/JaCoCo-334155?style=flat-square" alt="JaCoCo"></td></tr>
+<tr><td><b>DevOps and tools</b></td><td><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></td></tr>
+</table>
 
-**Java & Backend**
+## Featured projects
 
-<p><img src="https://skillicons.dev/icons?i=java,spring&theme=light" alt="Java and Spring Boot"></p>
+### [EDU_Centor](https://github.com/nusratovmironshox125-wq/EDU_Centor): education centre platform on microservices
 
-**Databases**
+[![CI](https://github.com/nusratovmironshox125-wq/EDU_Centor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nusratovmironshox125-wq/EDU_Centor/actions/workflows/ci.yml)
 
-<p><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=light" alt="PostgreSQL, MongoDB, Redis"></p>
+Groups, attendance, homework, tests, video lessons, payments and a "risk radar" that flags students who may drop out.
 
-**Tools**
+- 7 business services behind an API gateway with JWT checks and rate limiting
+- Transactional outbox with idempotent consumers, so events survive a service being down
+- Circuit breakers and retries with Resilience4j, end-to-end tracing in Zipkin
+- 300+ tests on JUnit 5 and Testcontainers. The build fails if service-layer coverage drops below 70%
+- The full stack runs in Docker Compose, and GitHub Actions checks every push
 
-<p><img src="https://skillicons.dev/icons?i=git,github,maven,docker&theme=light" alt="Git, GitHub, Maven, Docker"></p>
+<details>
+<summary><b>Architecture</b></summary>
 
-**Web basics**
+```mermaid
+flowchart LR
+  WEB["React web app"] --> GW["API Gateway<br/>JWT, rate limit"]
+  GW --> S["auth · academic · learning<br/>media · billing · insight · notification"]
+  S -- "events: outbox + OpenFeign" --> S
+  S --> PG[("PostgreSQL<br/>schema per service")]
+  S --> RD[("Redis")]
+  S --> MN[("MinIO")]
+  S -.-> ZP["Zipkin"]
+  S --> TG["Telegram, email"]
+```
 
-<p><img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=light" alt="HTML, CSS, JavaScript, Bootstrap"></p>
+</details>
 
-### 📚 What I Know
+### More projects
 
-- **Java & Core:** Java, OOP, Collections, Generics, Exceptions, Multithreading, Stream API, Optional, Time API, IO/NIO, Reflection, Annotations, Regex, SOLID, Design Patterns
-- **Backend:** Spring Boot, Spring Framework (IoC/DI, AOP), Spring MVC, Spring Security, JWT, Spring Data JPA, Hibernate/JPA, JPQL, REST API, Jackson, Swagger/OpenAPI, MapStruct, Spring Events, Scheduling, @Async, Thymeleaf, FreeMarker, Jakarta EE (Servlet, JSP, JSTL), Bean Validation, Lombok, WebClient/OpenFeign (basic), GraphQL (basic)
-- **Databases:** PostgreSQL, SQL, PL/pgSQL, MongoDB, Redis, Flyway, Liquibase, JDBC
-- **Testing:** JUnit, Mockito, Spring Boot Test (@SpringBootTest, @DataJpaTest, @WebMvcTest), TDD basics
-- **Tools:** Git, GitHub, Maven, Docker, Docker Compose, CI/CD (GitHub Actions), Tomcat, Logging
-- **Web:** HTML, CSS, JavaScript, Bootstrap
+| Project | What it does | Stack |
+|---|---|---|
+| [EDU_Center_Monolit](https://github.com/nusratovmironshox125-wq/EDU_Center_Monolit) | The same platform as a modular monolith: modules communicate through Spring Events, with SOLID and architecture decisions documented | Java 21, Spring Boot 3.5, PostgreSQL, Redis, Flyway |
+| [Mobile-Shop-Project](https://github.com/nusratovmironshox125-wq/Mobile-Shop-Project) | Phone and laptop storefront with orders, staff roles, an audit log and Telegram notifications. CI builds the app and checks the running site | Java 21, Spring Boot 4, PostgreSQL 18, React 19 |
+| [Todo API](https://github.com/nusratovmironshox125-wq/Exsem_Todo_with_Spring-Boot) | Task manager with registration, login and an admin role | Java, Spring Boot, Spring Security |
 
-<p align="center"><img src="assets/footer.svg" alt="Decorative teal wave footer" width="100%"></p>
+## Skills in detail
+
+| Area | Topics |
+|---|---|
+| **Java** | OOP, Collections, Generics, Stream API, Optional, multithreading and concurrency, IO/NIO, Reflection, annotations |
+| **Spring** | IoC/DI, AOP, MVC, Security (JWT, RBAC, CSRF, CORS), Data JPA, Cache, Events, Scheduling, `@Async`, Validation |
+| **Databases** | Joins, indexes, transactions and ACID, views, PL/pgSQL functions and triggers, migrations, MongoDB aggregation |
+| **Quality** | Unit and integration tests, `@WebMvcTest`, `@DataJpaTest`, Mockito, code coverage |
+| **Java EE** | Servlets, JSP, JDBC, JPA/Hibernate, Bean Validation |
+
+## Contact
+
+<p><a href="https://www.linkedin.com/in/mironshoh-nusratov/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"></a></p>
