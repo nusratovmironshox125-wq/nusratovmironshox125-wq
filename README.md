@@ -4,12 +4,13 @@
 
 ## About
 
-I build backend systems in Java and Spring Boot: REST APIs, role-based security, relational data models and services that talk to each other through events. I like code that is covered by tests, documented and starts with one command.
+I build backends in Java 17/21 and Spring Boot. My largest project has seven microservices, 300+ tests and a full Docker Compose setup. I am equally comfortable owning a task alone and working in a team.
 
-- **Focus:** Spring Boot microservices, PostgreSQL, clean modular architecture
-- **Education:** Java backend course, PDP Academy
-- **Languages:** Uzbek, Russian
-- **Location:** Tashkent, Uzbekistan. Open to Middle Java Backend Developer positions
+- **On my own:** I take a task from requirements and data model to API, tests and CI/CD.
+- **In a team:** I find common ground quickly and agree on decisions so the work keeps moving.
+- **Process:** I record decisions in ADRs and READMEs and ship larger changes through pull requests.
+
+**Education:** Java backend course, PDP Academy<br>**Languages:** Uzbek, Russian<br>**Location:** Tashkent, Uzbekistan. Open to Middle Java Backend Developer positions
 
 ## Tech stack
 
